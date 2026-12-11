@@ -1,0 +1,15 @@
+C:\Users\Student_09\Documents\Lab01-Mikhaylova\Lab01-Mikhaylova\bin\Debug\net10.0\Lab01-Mikhaylova.exe
+C:\Users\Student_09\Documents\Lab01-Mikhaylova\Lab01-Mikhaylova\bin\Debug\net10.0\Lab01-Mikhaylova.deps.json
+C:\Users\Student_09\Documents\Lab01-Mikhaylova\Lab01-Mikhaylova\bin\Debug\net10.0\Lab01-Mikhaylova.runtimeconfig.json
+C:\Users\Student_09\Documents\Lab01-Mikhaylova\Lab01-Mikhaylova\bin\Debug\net10.0\Lab01-Mikhaylova.dll
+C:\Users\Student_09\Documents\Lab01-Mikhaylova\Lab01-Mikhaylova\bin\Debug\net10.0\Lab01-Mikhaylova.pdb
+C:\Users\Student_09\Documents\Lab01-Mikhaylova\Lab01-Mikhaylova\obj\Debug\net10.0\Lab01-Mikhaylova.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student_09\Documents\Lab01-Mikhaylova\Lab01-Mikhaylova\obj\Debug\net10.0\Lab01-Mikhaylova.AssemblyInfoInputs.cache
+C:\Users\Student_09\Documents\Lab01-Mikhaylova\Lab01-Mikhaylova\obj\Debug\net10.0\Lab01-Mikhaylova.AssemblyInfo.cs
+C:\Users\Student_09\Documents\Lab01-Mikhaylova\Lab01-Mikhaylova\obj\Debug\net10.0\Lab01-Mikhaylova.csproj.CoreCompileInputs.cache
+C:\Users\Student_09\Documents\Lab01-Mikhaylova\Lab01-Mikhaylova\obj\Debug\net10.0\Lab01-Mikhaylova.sourcelink.json
+C:\Users\Student_09\Documents\Lab01-Mikhaylova\Lab01-Mikhaylova\obj\Debug\net10.0\Lab01-Mikhaylova.dll
+C:\Users\Student_09\Documents\Lab01-Mikhaylova\Lab01-Mikhaylova\obj\Debug\net10.0\refint\Lab01-Mikhaylova.dll
+C:\Users\Student_09\Documents\Lab01-Mikhaylova\Lab01-Mikhaylova\obj\Debug\net10.0\Lab01-Mikhaylova.pdb
+C:\Users\Student_09\Documents\Lab01-Mikhaylova\Lab01-Mikhaylova\obj\Debug\net10.0\Lab01-Mikhaylova.genruntimeconfig.cache
+C:\Users\Student_09\Documents\Lab01-Mikhaylova\Lab01-Mikhaylova\obj\Debug\net10.0\ref\Lab01-Mikhaylova.dll
